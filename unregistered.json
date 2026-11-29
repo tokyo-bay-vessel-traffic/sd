@@ -1,13 +1,6 @@
 {
-  "generatedAt": "2026-11-29T04:00:52.478Z",
+  "generatedAt": "2026-11-29T04:15:37.814Z",
   "portFetched": false,
-  "count": 1,
-  "ships": [
-    {
-      "name": "OSAKA VOYAGER",
-      "kind": "西航路",
-      "flag": "KOR",
-      "date": "11/29"
-    }
-  ]
+  "count": 0,
+  "ships": []
 }
