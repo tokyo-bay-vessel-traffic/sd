@@ -1,13 +1,6 @@
 {
-  "generatedAt": "2026-12-01T16:00:58.196Z",
+  "generatedAt": "2026-12-01T16:15:30.933Z",
   "portFetched": true,
-  "count": 1,
-  "ships": [
-    {
-      "name": "HONG DA",
-      "kind": "西航路",
-      "flag": "HKG",
-      "date": "12/02"
-    }
-  ]
+  "count": 0,
+  "ships": []
 }
