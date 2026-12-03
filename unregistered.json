@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-03T05:15:35.469Z",
+  "generatedAt": "2026-12-03T05:30:46.061Z",
   "portFetched": true,
-  "count": 1,
+  "count": 2,
   "ships": [
     {
       "name": "HOPE C",
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/05"
+    },
+    {
+      "name": "公龍丸",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/04"
     }
   ]
 }
