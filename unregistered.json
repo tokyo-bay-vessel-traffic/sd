@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-03T14:45:32.806Z",
+  "generatedAt": "2026-12-03T15:00:57.457Z",
   "portFetched": true,
-  "count": 2,
+  "count": 3,
   "ships": [
     {
       "name": "HOPE C",
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/05"
+    },
+    {
+      "name": "SITC KWANGYANG",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/11"
     },
     {
       "name": "公龍丸",
