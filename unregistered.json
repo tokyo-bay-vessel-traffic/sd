@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T15:00:56.014Z",
+  "generatedAt": "2026-12-04T15:15:40.047Z",
   "portFetched": true,
-  "count": 4,
+  "count": 5,
   "ships": [
     {
       "name": "HEDWIG SCHULTE",
@@ -26,6 +26,12 @@
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/11"
+    },
+    {
+      "name": "公龍丸",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/06"
     }
   ]
 }
