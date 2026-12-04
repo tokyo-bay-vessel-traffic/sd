@@ -1,8 +1,20 @@
 {
-  "generatedAt": "2026-12-04T02:30:40.441Z",
+  "generatedAt": "2026-12-04T02:45:32.602Z",
   "portFetched": true,
-  "count": 3,
+  "count": 5,
   "ships": [
+    {
+      "name": "HEDWIG SCHULTE",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
+      "date": "12/07"
+    },
+    {
+      "name": "HONG DA",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/08"
+    },
     {
       "name": "HOPE C",
       "kind": "フルコンテナ船",
