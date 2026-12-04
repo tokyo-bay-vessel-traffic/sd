@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T05:00:50.704Z",
+  "generatedAt": "2026-12-04T05:15:32.426Z",
   "portFetched": true,
-  "count": 5,
+  "count": 6,
   "ships": [
     {
       "name": "HEDWIG SCHULTE",
@@ -17,8 +17,8 @@
     },
     {
       "name": "HOPE C",
-      "kind": "フルコンテナ船",
-      "flag": "LIBERIA",
+      "kind": "西航路",
+      "flag": "LBR",
       "date": "12/05"
     },
     {
@@ -32,6 +32,12 @@
       "kind": "東航路",
       "flag": "JPN",
       "date": "12/04"
+    },
+    {
+      "name": "公龍丸",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/05"
     }
   ]
 }
