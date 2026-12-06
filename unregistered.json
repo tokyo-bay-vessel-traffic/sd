@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-06T23:00:49.380Z",
+  "generatedAt": "2026-12-06T23:15:29.696Z",
   "portFetched": true,
   "count": 4,
   "ships": [
     {
       "name": "HEDWIG SCHULTE",
-      "kind": "西航路",
-      "flag": "SGP",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
       "date": "12/07"
     },
     {
