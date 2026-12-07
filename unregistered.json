@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-07T06:15:32.692Z",
+  "generatedAt": "2026-12-07T06:30:42.704Z",
   "portFetched": true,
-  "count": 4,
+  "count": 5,
   "ships": [
+    {
+      "name": "FORTUNE COOKIE",
+      "kind": "一般貨物船",
+      "flag": "LIBERIA",
+      "date": "12/10"
+    },
     {
       "name": "HEDWIG SCHULTE",
       "kind": "西航路",
