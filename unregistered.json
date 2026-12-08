@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-08T01:30:42.172Z",
+  "generatedAt": "2026-12-08T01:45:31.558Z",
   "portFetched": true,
-  "count": 5,
+  "count": 6,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
       "kind": "一般貨物船",
+      "flag": "LIBERIA",
+      "date": "12/10"
+    },
+    {
+      "name": "GSL CHLOE",
+      "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/10"
     },
