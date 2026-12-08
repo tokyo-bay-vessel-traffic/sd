@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:15:30.951Z",
+  "generatedAt": "2026-12-08T05:30:41.659Z",
   "portFetched": true,
   "count": 7,
   "ships": [
@@ -29,9 +29,9 @@
     },
     {
       "name": "HONG DA",
-      "kind": "フルコンテナ船",
-      "flag": "HONG KONG",
-      "date": "12/08"
+      "kind": "西航路",
+      "flag": "HKG",
+      "date": "12/09"
     },
     {
       "name": "JUN HE",
