@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-08T02:30:44.474Z",
+  "generatedAt": "2026-12-08T02:45:33.114Z",
   "portFetched": true,
-  "count": 6,
+  "count": 7,
   "ships": [
+    {
+      "name": "ARGUS",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/10"
+    },
     {
       "name": "FORTUNE COOKIE",
       "kind": "一般貨物船",
