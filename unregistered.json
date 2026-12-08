@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T08:45:33.960Z",
+  "generatedAt": "2026-12-08T09:00:52.232Z",
   "portFetched": true,
-  "count": 7,
+  "count": 6,
   "ships": [
     {
       "name": "ARGUS",
@@ -20,12 +20,6 @@
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/10"
-    },
-    {
-      "name": "HEDWIG SCHULTE",
-      "kind": "西航路",
-      "flag": "SGP",
-      "date": "12/08"
     },
     {
       "name": "HONG DA",
