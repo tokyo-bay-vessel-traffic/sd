@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T02:15:30.748Z",
+  "generatedAt": "2026-12-09T02:30:42.873Z",
   "portFetched": true,
-  "count": 5,
+  "count": 6,
   "ships": [
     {
       "name": "ARGUS",
@@ -20,6 +20,12 @@
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/10"
+    },
+    {
+      "name": "HONG DA",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/15"
     },
     {
       "name": "JUN HE",
