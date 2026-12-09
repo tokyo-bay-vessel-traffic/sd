@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T07:15:30.652Z",
+  "generatedAt": "2026-12-09T07:30:42.063Z",
   "portFetched": true,
-  "count": 7,
+  "count": 8,
   "ships": [
     {
       "name": "ARGUS",
@@ -13,7 +13,7 @@
       "name": "FORTUNE COOKIE",
       "kind": "一般貨物船",
       "flag": "LIBERIA",
-      "date": "12/10"
+      "date": "12/14"
     },
     {
       "name": "GSL CHLOE",
@@ -26,6 +26,12 @@
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/15"
+    },
+    {
+      "name": "JOSCO LUCKY",
+      "kind": "フルコンテナ船",
+      "flag": "CHINA",
+      "date": "12/11"
     },
     {
       "name": "JUN HE",
