@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T05:15:32.928Z",
+  "generatedAt": "2026-12-09T05:30:41.807Z",
   "portFetched": true,
-  "count": 6,
+  "count": 7,
   "ships": [
     {
       "name": "ARGUS",
@@ -32,6 +32,12 @@
       "kind": "一般貨物船",
       "flag": "BELIZE",
       "date": "12/14"
+    },
+    {
+      "name": "MOL CHARISMA",
+      "kind": "フルコンテナ船",
+      "flag": "BAHAMAS",
+      "date": "12/16"
     },
     {
       "name": "SITC KWANGYANG",
