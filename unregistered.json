@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T22:45:29.744Z",
+  "generatedAt": "2026-12-09T23:00:52.511Z",
   "portFetched": true,
   "count": 8,
   "ships": [
     {
       "name": "ARGUS",
-      "kind": "西航路",
-      "flag": "LBR",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
       "date": "12/10"
     },
     {
