@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-10T20:00:49.178Z",
+  "generatedAt": "2026-12-10T20:15:29.158Z",
   "portFetched": true,
-  "count": 10,
+  "count": 9,
   "ships": [
-    {
-      "name": "ARGUS",
-      "kind": "西航路",
-      "flag": "LBR",
-      "date": "12/11"
-    },
     {
       "name": "FORTUNE COOKIE",
       "kind": "一般貨物船",
