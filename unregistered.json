@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T15:00:59.279Z",
+  "generatedAt": "2026-12-10T15:15:32.838Z",
   "portFetched": true,
-  "count": 9,
+  "count": 11,
   "ships": [
     {
       "name": "ARGUS",
@@ -46,10 +46,22 @@
       "date": "12/16"
     },
     {
+      "name": "SAPPHIRE PRINCESS",
+      "kind": "西航路",
+      "flag": "GBR",
+      "date": "12/12"
+    },
+    {
       "name": "SITC KWANGYANG",
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/15"
+    },
+    {
+      "name": "しゅれいＩＩ",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/11"
     },
     {
       "name": "公龍丸",
