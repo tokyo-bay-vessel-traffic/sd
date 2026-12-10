@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T05:00:50.458Z",
+  "generatedAt": "2026-12-10T05:15:30.253Z",
   "portFetched": true,
-  "count": 8,
+  "count": 9,
   "ships": [
     {
       "name": "ARGUS",
-      "kind": "フルコンテナ船",
-      "flag": "LIBERIA",
-      "date": "12/10"
+      "kind": "西航路",
+      "flag": "LBR",
+      "date": "12/11"
     },
     {
       "name": "FORTUNE COOKIE",
@@ -49,6 +49,12 @@
       "name": "SITC KWANGYANG",
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
+      "date": "12/11"
+    },
+    {
+      "name": "公龍丸",
+      "kind": "東航路",
+      "flag": "JPN",
       "date": "12/11"
     }
   ]
