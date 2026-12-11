@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T05:15:31.312Z",
+  "generatedAt": "2026-12-11T05:30:40.559Z",
   "portFetched": true,
-  "count": 8,
+  "count": 9,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
@@ -38,6 +38,12 @@
       "kind": "フルコンテナ船",
       "flag": "BAHAMAS",
       "date": "12/16"
+    },
+    {
+      "name": "SAPPHIRE PRINCESS",
+      "kind": "西航路",
+      "flag": "GBR",
+      "date": "12/12"
     },
     {
       "name": "SITC KWANGYANG",
