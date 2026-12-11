@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:30:43.471Z",
+  "generatedAt": "2026-12-11T06:45:33.275Z",
   "portFetched": true,
   "count": 9,
   "ships": [
@@ -13,7 +13,7 @@
       "name": "GSL CHLOE",
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
-      "date": "12/13"
+      "date": "12/14"
     },
     {
       "name": "HONG DA",
@@ -25,7 +25,7 @@
       "name": "JOSCO LUCKY",
       "kind": "フルコンテナ船",
       "flag": "CHINA",
-      "date": "12/12"
+      "date": "12/14"
     },
     {
       "name": "JUN HE",
