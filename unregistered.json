@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T01:45:30.197Z",
+  "generatedAt": "2026-12-12T02:00:49.841Z",
   "portFetched": true,
-  "count": 8,
+  "count": 9,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
@@ -50,6 +50,12 @@
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/15"
+    },
+    {
+      "name": "公龍丸",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/12"
     }
   ]
 }
