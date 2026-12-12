@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T14:45:31.247Z",
+  "generatedAt": "2026-12-12T15:00:50.134Z",
   "portFetched": true,
-  "count": 9,
+  "count": 10,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
@@ -20,6 +20,12 @@
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/15"
+    },
+    {
+      "name": "HOPE C",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/20"
     },
     {
       "name": "JOSCO LUCKY",
