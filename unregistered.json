@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-12T15:00:50.134Z",
+  "generatedAt": "2026-12-12T15:15:30.051Z",
   "portFetched": true,
   "count": 10,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
-      "kind": "一般貨物船",
-      "flag": "LIBERIA",
+      "kind": "西航路",
+      "flag": "LBR",
       "date": "12/14"
     },
     {
       "name": "GSL CHLOE",
-      "kind": "フルコンテナ船",
-      "flag": "LIBERIA",
+      "kind": "西航路",
+      "flag": "LBR",
       "date": "12/14"
     },
     {
@@ -29,8 +29,8 @@
     },
     {
       "name": "JOSCO LUCKY",
-      "kind": "フルコンテナ船",
-      "flag": "CHINA",
+      "kind": "西航路",
+      "flag": "HKG",
       "date": "12/14"
     },
     {
