@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T15:00:52.883Z",
+  "generatedAt": "2026-12-13T15:15:29.283Z",
   "portFetched": true,
-  "count": 9,
+  "count": 10,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
@@ -56,6 +56,12 @@
       "kind": "東航路",
       "flag": "JPN",
       "date": "12/14"
+    },
+    {
+      "name": "飛鳥３",
+      "kind": "西航路",
+      "flag": "JPN",
+      "date": "12/15"
     }
   ]
 }
