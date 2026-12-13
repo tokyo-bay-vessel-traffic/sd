@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T23:00:48.472Z",
+  "generatedAt": "2026-12-13T23:15:31.761Z",
   "portFetched": true,
   "count": 9,
   "ships": [
@@ -11,8 +11,8 @@
     },
     {
       "name": "GSL CHLOE",
-      "kind": "西航路",
-      "flag": "LBR",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
       "date": "12/14"
     },
     {
