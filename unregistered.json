@@ -1,13 +1,61 @@
 {
-  "generatedAt": "2026-12-14T03:30:39.231Z",
-  "portFetched": false,
-  "count": 1,
+  "generatedAt": "2026-12-14T03:45:31.696Z",
+  "portFetched": true,
+  "count": 9,
   "ships": [
+    {
+      "name": "FORTUNE COOKIE",
+      "kind": "一般貨物船",
+      "flag": "LIBERIA",
+      "date": "12/14"
+    },
+    {
+      "name": "GSL CHLOE",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/14"
+    },
+    {
+      "name": "HONG DA",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/15"
+    },
+    {
+      "name": "HOPE C",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/20"
+    },
     {
       "name": "JOSCO LUCKY",
       "kind": "西航路",
       "flag": "HKG",
       "date": "12/14"
+    },
+    {
+      "name": "JUN HE",
+      "kind": "一般貨物船",
+      "flag": "BELIZE",
+      "date": "12/18"
+    },
+    {
+      "name": "MOL CHARISMA",
+      "kind": "フルコンテナ船",
+      "flag": "BAHAMAS",
+      "date": "12/16"
+    },
+    {
+      "name": "RUN KAI",
+      "kind": "一般貨物船",
+      "flag": "JAMAICA",
+      "date": "12/17"
+    },
+    {
+      "name": "SITC KWANGYANG",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/15"
     }
   ]
 }
