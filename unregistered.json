@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T15:15:31.244Z",
+  "generatedAt": "2026-12-14T15:30:48.607Z",
   "portFetched": true,
-  "count": 14,
+  "count": 13,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
@@ -74,12 +74,6 @@
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/17"
-    },
-    {
-      "name": "VICTORY HONOR",
-      "kind": "西航路",
-      "flag": "BHS",
-      "date": "12/16"
     },
     {
       "name": "飛鳥３",
