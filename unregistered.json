@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T05:15:29.670Z",
+  "generatedAt": "2026-12-14T05:30:41.683Z",
   "portFetched": true,
-  "count": 11,
+  "count": 13,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
@@ -58,10 +58,22 @@
       "date": "12/17"
     },
     {
+      "name": "SITC HAODE",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/18"
+    },
+    {
       "name": "SITC KWANGYANG",
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
       "date": "12/15"
+    },
+    {
+      "name": "SITC XIANDE",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/17"
     },
     {
       "name": "飛鳥３",
