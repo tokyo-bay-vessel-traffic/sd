@@ -1,16 +1,10 @@
 {
-  "generatedAt": "2026-12-14T20:00:49.808Z",
+  "generatedAt": "2026-12-14T20:15:29.483Z",
   "portFetched": true,
-  "count": 13,
+  "count": 12,
   "ships": [
     {
       "name": "FORTUNE COOKIE",
-      "kind": "西航路",
-      "flag": "LBR",
-      "date": "12/15"
-    },
-    {
-      "name": "GSL CHLOE",
       "kind": "西航路",
       "flag": "LBR",
       "date": "12/15"
