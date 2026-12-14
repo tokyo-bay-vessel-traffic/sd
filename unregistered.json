@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T06:15:30.596Z",
+  "generatedAt": "2026-12-14T06:30:38.980Z",
   "portFetched": true,
   "count": 13,
   "ships": [
@@ -55,7 +55,7 @@
       "name": "RUN KAI",
       "kind": "一般貨物船",
       "flag": "JAMAICA",
-      "date": "12/17"
+      "date": "12/15"
     },
     {
       "name": "SITC HAODE",
@@ -67,7 +67,7 @@
       "name": "SITC KWANGYANG",
       "kind": "フルコンテナ船",
       "flag": "HONG KONG",
-      "date": "12/15"
+      "date": "12/19"
     },
     {
       "name": "SITC XIANDE",
