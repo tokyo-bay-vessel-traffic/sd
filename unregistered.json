@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T15:15:27.414Z",
+  "generatedAt": "2026-12-15T15:30:32.703Z",
   "portFetched": true,
-  "count": 12,
+  "count": 10,
   "ships": [
     {
       "name": "CA SHANGHAI",
@@ -11,8 +11,8 @@
     },
     {
       "name": "EVER SIGMA",
-      "kind": "西航路",
-      "flag": "GBR",
+      "kind": "フルコンテナ船",
+      "flag": "UNITED KINGDOM",
       "date": "12/17"
     },
     {
@@ -29,9 +29,9 @@
     },
     {
       "name": "JUN HE",
-      "kind": "東航路",
-      "flag": "BLZ",
-      "date": "12/17"
+      "kind": "一般貨物船",
+      "flag": "BELIZE",
+      "date": "12/18"
     },
     {
       "name": "MOL CHARISMA",
@@ -62,18 +62,6 @@
       "kind": "西航路",
       "flag": "BHS",
       "date": "12/16"
-    },
-    {
-      "name": "銀河丸",
-      "kind": "西航路",
-      "flag": "JPN",
-      "date": "12/17"
-    },
-    {
-      "name": "飛鳥３",
-      "kind": "西航路",
-      "flag": "JPN",
-      "date": "12/17"
     }
   ]
 }
