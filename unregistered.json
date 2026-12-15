@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:00:37.438Z",
+  "generatedAt": "2026-12-15T18:15:25.137Z",
   "portFetched": true,
   "count": 10,
   "ships": [
@@ -17,9 +17,9 @@
     },
     {
       "name": "HONG DA",
-      "kind": "西航路",
-      "flag": "HKG",
-      "date": "12/16"
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/22"
     },
     {
       "name": "HOPE C",
