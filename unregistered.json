@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T08:30:45.652Z",
+  "generatedAt": "2026-12-15T08:45:32.804Z",
   "portFetched": true,
-  "count": 14,
+  "count": 13,
   "ships": [
     {
       "name": "CA SHANGHAI",
@@ -80,12 +80,6 @@
       "kind": "西航路",
       "flag": "BHS",
       "date": "12/16"
-    },
-    {
-      "name": "飛鳥３",
-      "kind": "西航路",
-      "flag": "JPN",
-      "date": "12/15"
     }
   ]
 }
