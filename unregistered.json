@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:00:49.236Z",
+  "generatedAt": "2026-12-15T08:15:30.239Z",
   "portFetched": true,
   "count": 14,
   "ships": [
@@ -47,8 +47,8 @@
     },
     {
       "name": "PRETTY MERAK",
-      "kind": "東航路",
-      "flag": "LBR",
+      "kind": "一般貨物船",
+      "flag": "LIBERIA",
       "date": "12/15"
     },
     {
