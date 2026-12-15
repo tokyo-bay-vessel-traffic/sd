@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T10:30:35.274Z",
+  "generatedAt": "2026-12-15T10:45:25.999Z",
   "portFetched": true,
-  "count": 13,
+  "count": 12,
   "ships": [
     {
       "name": "CA SHANGHAI",
@@ -14,12 +14,6 @@
       "kind": "フルコンテナ船",
       "flag": "UNITED KINGDOM",
       "date": "12/17"
-    },
-    {
-      "name": "FORTUNE COOKIE",
-      "kind": "西航路",
-      "flag": "LBR",
-      "date": "12/15"
     },
     {
       "name": "HONG DA",
