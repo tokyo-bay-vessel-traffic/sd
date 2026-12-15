@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T14:45:26.206Z",
+  "generatedAt": "2026-12-15T15:00:37.767Z",
   "portFetched": true,
-  "count": 12,
+  "count": 10,
   "ships": [
     {
       "name": "CA SHANGHAI",
@@ -38,18 +38,6 @@
       "kind": "西航路",
       "flag": "BHS",
       "date": "12/16"
-    },
-    {
-      "name": "PRETTY MERAK",
-      "kind": "一般貨物船",
-      "flag": "LIBERIA",
-      "date": "12/15"
-    },
-    {
-      "name": "RUN KAI",
-      "kind": "一般貨物船",
-      "flag": "JAMAICA",
-      "date": "12/15"
     },
     {
       "name": "SITC HAODE",
