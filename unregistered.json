@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-15T02:15:32.594Z",
+  "generatedAt": "2026-12-15T02:30:39.578Z",
   "portFetched": true,
-  "count": 11,
+  "count": 12,
   "ships": [
+    {
+      "name": "EVER SIGMA",
+      "kind": "フルコンテナ船",
+      "flag": "UNITED KINGDOM",
+      "date": "12/17"
+    },
     {
       "name": "FORTUNE COOKIE",
       "kind": "西航路",
