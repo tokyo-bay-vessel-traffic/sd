@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-15T06:15:30.396Z",
+  "generatedAt": "2026-12-15T06:30:40.990Z",
   "portFetched": true,
-  "count": 13,
+  "count": 14,
   "ships": [
+    {
+      "name": "CA SHANGHAI",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/18"
+    },
     {
       "name": "EVER SIGMA",
       "kind": "フルコンテナ船",
