@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-16T01:30:29.516Z",
+  "generatedAt": "2026-12-16T01:45:23.992Z",
   "portFetched": true,
-  "count": 0,
-  "ships": []
+  "count": 1,
+  "ships": [
+    {
+      "name": "ONE GEORGE WASHINGTON",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
+      "date": "12/20"
+    }
+  ]
 }
