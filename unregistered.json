@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-17T14:45:25.916Z",
+  "generatedAt": "2026-12-17T15:00:37.707Z",
   "portFetched": true,
-  "count": 2,
+  "count": 4,
   "ships": [
+    {
+      "name": "ACX PEARL",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/25"
+    },
     {
       "name": "ONE GEORGE WASHINGTON",
       "kind": "フルコンテナ船",
@@ -13,6 +19,12 @@
       "name": "WHERO",
       "kind": "西航路",
       "flag": "PAN",
+      "date": "12/18"
+    },
+    {
+      "name": "しゅれいＩＩ",
+      "kind": "東航路",
+      "flag": "JPN",
       "date": "12/18"
     }
   ]
