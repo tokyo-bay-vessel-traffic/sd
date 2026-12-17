@@ -1,14 +1,8 @@
 {
-  "generatedAt": "2026-12-17T03:15:24.807Z",
-  "portFetched": true,
-  "count": 3,
+  "generatedAt": "2026-12-17T03:30:45.245Z",
+  "portFetched": false,
+  "count": 2,
   "ships": [
-    {
-      "name": "ONE GEORGE WASHINGTON",
-      "kind": "フルコンテナ船",
-      "flag": "SINGAPORE",
-      "date": "12/20"
-    },
     {
       "name": "押航 第５光運丸/土運船 SS－３０",
       "kind": "東航路",
