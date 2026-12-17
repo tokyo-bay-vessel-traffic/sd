@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T08:30:32.266Z",
+  "generatedAt": "2026-12-17T08:45:30.631Z",
   "portFetched": true,
-  "count": 3,
+  "count": 2,
   "ships": [
     {
       "name": "ONE GEORGE WASHINGTON",
@@ -14,12 +14,6 @@
       "kind": "西航路",
       "flag": "PAN",
       "date": "12/18"
-    },
-    {
-      "name": "飛鳥３",
-      "kind": "西航路",
-      "flag": "JPN",
-      "date": "12/17"
     }
   ]
 }
