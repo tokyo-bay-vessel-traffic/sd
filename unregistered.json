@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T06:00:35.451Z",
+  "generatedAt": "2026-12-17T06:15:28.131Z",
   "portFetched": true,
-  "count": 4,
+  "count": 3,
   "ships": [
     {
       "name": "ONE GEORGE WASHINGTON",
@@ -14,12 +14,6 @@
       "kind": "西航路",
       "flag": "PAN",
       "date": "12/18"
-    },
-    {
-      "name": "押航 第５光運丸/土運船 SS－３０",
-      "kind": "東航路",
-      "flag": "JPN",
-      "date": "12/17"
     },
     {
       "name": "飛鳥３",
