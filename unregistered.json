@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:00:37.707Z",
+  "generatedAt": "2026-12-17T15:15:28.444Z",
   "portFetched": true,
   "count": 4,
   "ships": [
@@ -17,9 +17,9 @@
     },
     {
       "name": "WHERO",
-      "kind": "西航路",
+      "kind": "東航路",
       "flag": "PAN",
-      "date": "12/18"
+      "date": "12/19"
     },
     {
       "name": "しゅれいＩＩ",
