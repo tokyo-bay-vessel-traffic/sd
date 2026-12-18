@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T06:30:36.710Z",
+  "generatedAt": "2026-12-18T06:45:35.451Z",
   "portFetched": true,
-  "count": 5,
+  "count": 6,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -20,6 +20,12 @@
       "kind": "フルコンテナ船",
       "flag": "SINGAPORE",
       "date": "12/20"
+    },
+    {
+      "name": "RISUN 9",
+      "kind": "一般貨物船",
+      "flag": "JAMAICA",
+      "date": "12/19"
     },
     {
       "name": "WHERO",
