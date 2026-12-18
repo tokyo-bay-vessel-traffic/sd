@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-18T05:30:36.006Z",
+  "generatedAt": "2026-12-18T05:45:43.636Z",
   "portFetched": true,
-  "count": 4,
+  "count": 5,
   "ships": [
     {
       "name": "ACX PEARL",
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/25"
+    },
+    {
+      "name": "NYK ISABEL",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
+      "date": "12/21"
     },
     {
       "name": "ONE GEORGE WASHINGTON",
