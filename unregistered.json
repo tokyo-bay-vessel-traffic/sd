@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T07:00:38.304Z",
+  "generatedAt": "2026-12-19T07:15:28.797Z",
   "portFetched": true,
   "count": 6,
   "ships": [
@@ -23,8 +23,8 @@
     },
     {
       "name": "RISUN 9",
-      "kind": "東航路",
-      "flag": "JAM",
+      "kind": "一般貨物船",
+      "flag": "JAMAICA",
       "date": "12/19"
     },
     {
