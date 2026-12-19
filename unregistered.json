@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:15:29.984Z",
+  "generatedAt": "2026-12-19T15:30:33.089Z",
   "portFetched": true,
   "count": 5,
   "ships": [
@@ -11,14 +11,14 @@
     },
     {
       "name": "NYK ISABEL",
-      "kind": "西航路",
-      "flag": "SGP",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
       "date": "12/21"
     },
     {
       "name": "ONE GEORGE WASHINGTON",
-      "kind": "西航路",
-      "flag": "SGP",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
       "date": "12/21"
     },
     {
