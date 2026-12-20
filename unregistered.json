@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T05:00:36.221Z",
+  "generatedAt": "2026-12-20T05:15:30.442Z",
   "portFetched": true,
-  "count": 3,
+  "count": 4,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -11,14 +11,20 @@
     },
     {
       "name": "NYK ISABEL",
-      "kind": "フルコンテナ船",
-      "flag": "SINGAPORE",
+      "kind": "西航路",
+      "flag": "SGP",
       "date": "12/21"
     },
     {
       "name": "ONE GEORGE WASHINGTON",
-      "kind": "フルコンテナ船",
-      "flag": "SINGAPORE",
+      "kind": "西航路",
+      "flag": "SGP",
+      "date": "12/21"
+    },
+    {
+      "name": "第１勇和丸",
+      "kind": "東航路",
+      "flag": "JPN",
       "date": "12/21"
     }
   ]
