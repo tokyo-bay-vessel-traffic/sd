@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-20T15:00:47.136Z",
+  "generatedAt": "2026-12-20T15:15:28.421Z",
   "portFetched": true,
-  "count": 4,
+  "count": 7,
   "ships": [
     {
       "name": "ACX PEARL",
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/25"
+    },
+    {
+      "name": "AS SUSANNA",
+      "kind": "西航路",
+      "flag": "LBR",
+      "date": "12/22"
     },
     {
       "name": "NYK ISABEL",
@@ -22,10 +28,22 @@
       "date": "12/21"
     },
     {
-      "name": "第１勇和丸",
+      "name": "RISUN 9",
+      "kind": "東航路",
+      "flag": "JAM",
+      "date": "12/22"
+    },
+    {
+      "name": "第一勇和丸",
       "kind": "東航路",
       "flag": "JPN",
       "date": "12/21"
+    },
+    {
+      "name": "第十五興徳丸",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/22"
     }
   ]
 }
