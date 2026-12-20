@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T04:00:37.113Z",
+  "generatedAt": "2026-12-20T04:15:44.424Z",
   "portFetched": true,
-  "count": 4,
+  "count": 3,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -20,12 +20,6 @@
       "kind": "フルコンテナ船",
       "flag": "SINGAPORE",
       "date": "12/21"
-    },
-    {
-      "name": "第一勇和丸",
-      "kind": "東航路",
-      "flag": "JPN",
-      "date": "12/20"
     }
   ]
 }
