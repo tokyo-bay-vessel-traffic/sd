@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T14:45:42.181Z",
+  "generatedAt": "2026-12-21T15:00:42.030Z",
   "portFetched": true,
-  "count": 6,
+  "count": 7,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -14,12 +14,6 @@
       "kind": "西航路",
       "flag": "LBR",
       "date": "12/22"
-    },
-    {
-      "name": "NYK ISABEL",
-      "kind": "フルコンテナ船",
-      "flag": "SINGAPORE",
-      "date": "12/21"
     },
     {
       "name": "ONE GEORGE WASHINGTON",
@@ -38,6 +32,18 @@
       "kind": "東航路",
       "flag": "JAM",
       "date": "12/22"
+    },
+    {
+      "name": "SAN FRANCISCO BRIDGE",
+      "kind": "フルコンテナ船",
+      "flag": "PANAMA",
+      "date": "12/29"
+    },
+    {
+      "name": "SITC DALIAN",
+      "kind": "フルコンテナ船",
+      "flag": "HONG KONG",
+      "date": "12/29"
     }
   ]
 }
