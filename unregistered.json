@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:15:30.179Z",
+  "generatedAt": "2026-12-21T00:45:29.896Z",
   "portFetched": true,
-  "count": 3,
+  "count": 4,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -20,6 +20,12 @@
       "kind": "西航路",
       "flag": "SGP",
       "date": "12/21"
+    },
+    {
+      "name": "REMIT",
+      "kind": "一般貨物船",
+      "flag": "BELIZE",
+      "date": "12/22"
     }
   ]
 }
