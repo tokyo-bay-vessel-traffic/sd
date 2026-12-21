@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-21T05:15:26.538Z",
+  "generatedAt": "2026-12-21T05:30:35.232Z",
   "portFetched": true,
-  "count": 4,
+  "count": 7,
   "ships": [
     {
       "name": "ACX PEARL",
       "kind": "フルコンテナ船",
       "flag": "LIBERIA",
       "date": "12/25"
+    },
+    {
+      "name": "AS SUSANNA",
+      "kind": "西航路",
+      "flag": "LBR",
+      "date": "12/22"
     },
     {
       "name": "NYK ISABEL",
@@ -17,14 +23,26 @@
     },
     {
       "name": "ONE GEORGE WASHINGTON",
-      "kind": "フルコンテナ船",
-      "flag": "SINGAPORE",
-      "date": "12/21"
+      "kind": "西航路",
+      "flag": "SGP",
+      "date": "12/22"
     },
     {
       "name": "REMIT",
       "kind": "一般貨物船",
       "flag": "BELIZE",
+      "date": "12/22"
+    },
+    {
+      "name": "RISUN 9",
+      "kind": "東航路",
+      "flag": "JAM",
+      "date": "12/22"
+    },
+    {
+      "name": "第十五興徳丸",
+      "kind": "東航路",
+      "flag": "JPN",
       "date": "12/22"
     }
   ]
