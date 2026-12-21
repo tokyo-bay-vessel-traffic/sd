@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:00:54.405Z",
+  "generatedAt": "2026-12-21T10:15:39.444Z",
   "portFetched": true,
   "count": 6,
   "ships": [
@@ -17,8 +17,8 @@
     },
     {
       "name": "NYK ISABEL",
-      "kind": "西航路",
-      "flag": "SGP",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
       "date": "12/21"
     },
     {
