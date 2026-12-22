@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-22T23:15:31.484Z",
+  "generatedAt": "2026-12-22T23:30:34.367Z",
   "portFetched": true,
-  "count": 1,
+  "count": 2,
   "ships": [
+    {
+      "name": "SINO-OCEAN NO.1",
+      "kind": "一般貨物船",
+      "flag": "BELIZE",
+      "date": "12/23"
+    },
     {
       "name": "にらいかないＩＩ",
       "kind": "東航路",
