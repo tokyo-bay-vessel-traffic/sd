@@ -1,38 +1,8 @@
 {
-  "generatedAt": "2026-12-22T23:00:41.138Z",
+  "generatedAt": "2026-12-22T23:15:31.484Z",
   "portFetched": true,
-  "count": 6,
+  "count": 1,
   "ships": [
-    {
-      "name": "ACX PEARL",
-      "kind": "フルコンテナ船",
-      "flag": "LIBERIA",
-      "date": "12/25"
-    },
-    {
-      "name": "SAN FRANCISCO BRIDGE",
-      "kind": "フルコンテナ船",
-      "flag": "PANAMA",
-      "date": "12/29"
-    },
-    {
-      "name": "SINO OCEAN NO.1",
-      "kind": "東航路",
-      "flag": "BLZ",
-      "date": "12/23"
-    },
-    {
-      "name": "SITC DALIAN",
-      "kind": "フルコンテナ船",
-      "flag": "HONG KONG",
-      "date": "12/29"
-    },
-    {
-      "name": "TS CHIBA",
-      "kind": "フルコンテナ船",
-      "flag": "MARSHALL ISLANDS",
-      "date": "12/27"
-    },
     {
       "name": "にらいかないＩＩ",
       "kind": "東航路",
