@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T15:15:46.630Z",
+  "generatedAt": "2026-12-22T15:30:34.178Z",
   "portFetched": true,
-  "count": 8,
+  "count": 7,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -14,18 +14,6 @@
       "kind": "西航路",
       "flag": "LBR",
       "date": "12/23"
-    },
-    {
-      "name": "BF GIANT",
-      "kind": "西航路",
-      "flag": "LBR",
-      "date": "12/24"
-    },
-    {
-      "name": "REMIT",
-      "kind": "東航路",
-      "flag": "BLZ",
-      "date": "12/24"
     },
     {
       "name": "SAN FRANCISCO BRIDGE",
@@ -50,6 +38,12 @@
       "kind": "フルコンテナ船",
       "flag": "MARSHALL ISLANDS",
       "date": "12/27"
+    },
+    {
+      "name": "にらいかないＩＩ",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/23"
     }
   ]
 }
