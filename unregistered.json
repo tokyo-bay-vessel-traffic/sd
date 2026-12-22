@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:30:45.068Z",
+  "generatedAt": "2026-12-22T09:45:30.480Z",
   "portFetched": true,
   "count": 7,
   "ships": [
@@ -17,14 +17,8 @@
     },
     {
       "name": "REMIT",
-      "kind": "東航路",
-      "flag": "BLZ",
-      "date": "12/22"
-    },
-    {
-      "name": "RISUN 9",
-      "kind": "東航路",
-      "flag": "JAM",
+      "kind": "一般貨物船",
+      "flag": "BELIZE",
       "date": "12/22"
     },
     {
@@ -32,6 +26,12 @@
       "kind": "フルコンテナ船",
       "flag": "PANAMA",
       "date": "12/29"
+    },
+    {
+      "name": "SINO OCEAN NO.1",
+      "kind": "東航路",
+      "flag": "BLZ",
+      "date": "12/23"
     },
     {
       "name": "SITC DALIAN",
