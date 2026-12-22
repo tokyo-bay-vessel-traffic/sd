@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T14:45:30.283Z",
+  "generatedAt": "2026-12-22T15:00:51.063Z",
   "portFetched": true,
-  "count": 7,
+  "count": 6,
   "ships": [
     {
       "name": "ACX PEARL",
@@ -14,12 +14,6 @@
       "kind": "西航路",
       "flag": "LBR",
       "date": "12/23"
-    },
-    {
-      "name": "REMIT",
-      "kind": "一般貨物船",
-      "flag": "BELIZE",
-      "date": "12/22"
     },
     {
       "name": "SAN FRANCISCO BRIDGE",
