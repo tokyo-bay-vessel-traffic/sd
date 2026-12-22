@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:45:29.098Z",
+  "generatedAt": "2026-12-22T07:00:42.266Z",
   "portFetched": true,
   "count": 7,
   "ships": [
@@ -19,13 +19,13 @@
       "name": "REMIT",
       "kind": "東航路",
       "flag": "BLZ",
-      "date": "12/22"
+      "date": "NT"
     },
     {
       "name": "RISUN 9",
       "kind": "東航路",
       "flag": "JAM",
-      "date": "12/22"
+      "date": "NT"
     },
     {
       "name": "SAN FRANCISCO BRIDGE",
