@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T09:00:41.991Z",
-  "portFetched": true,
-  "count": 4,
+  "generatedAt": "2026-12-23T09:15:43.348Z",
+  "portFetched": false,
+  "count": 3,
   "ships": [
     {
       "name": "BF GIANT",
@@ -14,12 +14,6 @@
       "kind": "東航路",
       "flag": "LBR",
       "date": "12/24"
-    },
-    {
-      "name": "SINO-OCEAN NO.1",
-      "kind": "一般貨物船",
-      "flag": "BELIZE",
-      "date": "12/23"
     },
     {
       "name": "にらいかないＩＩ",
