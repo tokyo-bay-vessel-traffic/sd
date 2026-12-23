@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-23T02:30:39.840Z",
+  "generatedAt": "2026-12-23T02:45:35.595Z",
   "portFetched": true,
-  "count": 2,
+  "count": 3,
   "ships": [
+    {
+      "name": "BF GIANT",
+      "kind": "フルコンテナ船",
+      "flag": "LIBERIA",
+      "date": "12/24"
+    },
     {
       "name": "SINO-OCEAN NO.1",
       "kind": "一般貨物船",
