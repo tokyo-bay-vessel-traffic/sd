@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-23T15:00:42.469Z",
+  "generatedAt": "2026-12-23T15:15:32.060Z",
   "portFetched": true,
-  "count": 2,
+  "count": 3,
   "ships": [
     {
       "name": "BF GIANT",
       "kind": "西航路",
       "flag": "LBR",
       "date": "12/24"
+    },
+    {
+      "name": "DISCOVERY BAY",
+      "kind": "西航路",
+      "flag": "LBR",
+      "date": "12/25"
     },
     {
       "name": "PRETTY MERAK",
