@@ -1,17 +1,11 @@
 {
-  "generatedAt": "2026-12-24T01:15:30.319Z",
+  "generatedAt": "2026-12-24T01:30:33.676Z",
   "portFetched": true,
-  "count": 2,
+  "count": 1,
   "ships": [
     {
       "name": "BF GIANT",
       "kind": "西航路",
-      "flag": "LBR",
-      "date": "12/24"
-    },
-    {
-      "name": "PRETTY MERAK",
-      "kind": "東航路",
       "flag": "LBR",
       "date": "12/24"
     }
