@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T16:45:31.020Z",
+  "generatedAt": "2026-12-24T17:00:40.812Z",
   "portFetched": true,
-  "count": 4,
+  "count": 5,
   "ships": [
     {
       "name": "AIDA",
@@ -25,6 +25,12 @@
       "name": "PRETTY MERAK",
       "kind": "東航路",
       "flag": "LBR",
+      "date": "12/25"
+    },
+    {
+      "name": "しゅれいＩＩ",
+      "kind": "東航路",
+      "flag": "JPN",
       "date": "12/25"
     }
   ]
