@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-24T02:15:29.061Z",
+  "generatedAt": "2026-12-24T02:30:36.005Z",
   "portFetched": true,
-  "count": 1,
+  "count": 2,
   "ships": [
+    {
+      "name": "AIDA",
+      "kind": "一般貨物船",
+      "flag": "BERAU",
+      "date": "12/25"
+    },
     {
       "name": "BF GIANT",
       "kind": "西航路",
