@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:00:40.759Z",
+  "generatedAt": "2026-12-24T15:15:27.391Z",
   "portFetched": true,
   "count": 4,
   "ships": [
@@ -17,9 +17,9 @@
     },
     {
       "name": "DISCOVERY BAY",
-      "kind": "西航路",
+      "kind": "東航路",
       "flag": "LBR",
-      "date": "12/25"
+      "date": "12/26"
     },
     {
       "name": "PRETTY MERAK",
