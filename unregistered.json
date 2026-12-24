@@ -1,18 +1,12 @@
 {
-  "generatedAt": "2026-12-24T21:00:38.863Z",
+  "generatedAt": "2026-12-24T21:15:26.969Z",
   "portFetched": true,
-  "count": 5,
+  "count": 4,
   "ships": [
     {
       "name": "AIDA",
       "kind": "東航路",
       "flag": "PLW",
-      "date": "12/25"
-    },
-    {
-      "name": "BF GIANT",
-      "kind": "西航路",
-      "flag": "LBR",
       "date": "12/25"
     },
     {
