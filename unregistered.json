@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T14:45:29.479Z",
+  "generatedAt": "2026-12-25T15:00:38.312Z",
   "portFetched": true,
   "count": 3,
   "ships": [
     {
-      "name": "AIDA",
-      "kind": "一般貨物船",
-      "flag": "BERAU",
-      "date": "12/25"
+      "name": "BRIGHT SAKURA",
+      "kind": "フルコンテナ船",
+      "flag": "PANAMA",
+      "date": "01/02"
     },
     {
       "name": "DISCOVERY BAY",
