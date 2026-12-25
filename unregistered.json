@@ -1,13 +1,19 @@
 {
-  "generatedAt": "2026-12-25T05:15:30.907Z",
+  "generatedAt": "2026-12-25T05:30:44.387Z",
   "portFetched": true,
-  "count": 2,
+  "count": 3,
   "ships": [
     {
       "name": "AIDA",
       "kind": "一般貨物船",
       "flag": "BERAU",
       "date": "12/25"
+    },
+    {
+      "name": "DISCOVERY BAY",
+      "kind": "東航路",
+      "flag": "LBR",
+      "date": "12/26"
     },
     {
       "name": "しゅれいＩＩ",
