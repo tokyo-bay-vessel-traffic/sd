@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T00:00:41.046Z",
+  "generatedAt": "2026-12-25T00:15:32.268Z",
   "portFetched": true,
   "count": 4,
   "ships": [
     {
       "name": "AIDA",
-      "kind": "東航路",
-      "flag": "PLW",
+      "kind": "一般貨物船",
+      "flag": "BERAU",
       "date": "12/25"
     },
     {
