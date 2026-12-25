@@ -1,18 +1,12 @@
 {
-  "generatedAt": "2026-12-25T04:00:40.913Z",
+  "generatedAt": "2026-12-25T04:15:30.363Z",
   "portFetched": true,
-  "count": 3,
+  "count": 2,
   "ships": [
     {
       "name": "AIDA",
       "kind": "一般貨物船",
       "flag": "BERAU",
-      "date": "12/25"
-    },
-    {
-      "name": "PRETTY MERAK",
-      "kind": "東航路",
-      "flag": "LBR",
       "date": "12/25"
     },
     {
