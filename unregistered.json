@@ -1,19 +1,13 @@
 {
-  "generatedAt": "2026-12-26T07:00:37.765Z",
+  "generatedAt": "2026-12-26T07:15:33.353Z",
   "portFetched": true,
-  "count": 2,
+  "count": 1,
   "ships": [
     {
       "name": "BRIGHT SAKURA",
       "kind": "フルコンテナ船",
       "flag": "PANAMA",
       "date": "01/02"
-    },
-    {
-      "name": "SINO-OCEAN NO.1",
-      "kind": "東航路",
-      "flag": "BLZ",
-      "date": "12/26"
     }
   ]
 }
