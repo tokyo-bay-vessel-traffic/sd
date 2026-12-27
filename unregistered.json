@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T14:45:27.036Z",
+  "generatedAt": "2026-12-27T15:00:41.063Z",
   "portFetched": true,
-  "count": 2,
+  "count": 3,
   "ships": [
     {
       "name": "AIDA",
@@ -14,6 +14,12 @@
       "kind": "フルコンテナ船",
       "flag": "PANAMA",
       "date": "01/02"
+    },
+    {
+      "name": "NINGBO TRADER",
+      "kind": "フルコンテナ船",
+      "flag": "KOREA, REPUBLIC OF",
+      "date": "01/04"
     }
   ]
 }
