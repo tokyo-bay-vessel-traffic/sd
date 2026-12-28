@@ -1,8 +1,14 @@
 {
-  "generatedAt": "2026-12-28T05:15:30.729Z",
+  "generatedAt": "2026-12-28T05:30:33.655Z",
   "portFetched": true,
-  "count": 2,
+  "count": 3,
   "ships": [
+    {
+      "name": "AIDA",
+      "kind": "東航路",
+      "flag": "PLW",
+      "date": "12/29"
+    },
     {
       "name": "BRIGHT SAKURA",
       "kind": "フルコンテナ船",
