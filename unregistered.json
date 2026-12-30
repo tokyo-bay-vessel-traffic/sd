@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T05:00:55.141Z",
+  "generatedAt": "2026-12-30T05:15:27.720Z",
   "portFetched": true,
-  "count": 2,
+  "count": 4,
   "ships": [
     {
       "name": "BRIGHT SAKURA",
@@ -14,6 +14,18 @@
       "kind": "フルコンテナ船",
       "flag": "KOREA, REPUBLIC OF",
       "date": "01/04"
+    },
+    {
+      "name": "ONE HOUSTON",
+      "kind": "西航路",
+      "flag": "JPN",
+      "date": "12/31"
+    },
+    {
+      "name": "かいめい",
+      "kind": "東航路",
+      "flag": "JPN",
+      "date": "12/31"
     }
   ]
 }
