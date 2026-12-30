@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T14:59:43.447Z",
+  "generatedAt": "2026-12-30T15:00:39.400Z",
   "portFetched": true,
-  "count": 4,
+  "count": 5,
   "ships": [
     {
       "name": "BRIGHT SAKURA",
@@ -20,6 +20,12 @@
       "kind": "西航路",
       "flag": "JPN",
       "date": "12/31"
+    },
+    {
+      "name": "RESURGENCE",
+      "kind": "フルコンテナ船",
+      "flag": "BAHAMAS",
+      "date": "01/07"
     },
     {
       "name": "かいめい",
