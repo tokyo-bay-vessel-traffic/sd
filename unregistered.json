@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T14:45:35.680Z",
+  "generatedAt": "2026-12-31T15:00:45.013Z",
   "portFetched": true,
-  "count": 3,
+  "count": 4,
   "ships": [
     {
       "name": "BRIGHT SAKURA",
@@ -14,6 +14,12 @@
       "kind": "フルコンテナ船",
       "flag": "KOREA, REPUBLIC OF",
       "date": "01/04"
+    },
+    {
+      "name": "NYK VIRGO",
+      "kind": "フルコンテナ船",
+      "flag": "SINGAPORE",
+      "date": "01/08"
     },
     {
       "name": "RESURGENCE",
